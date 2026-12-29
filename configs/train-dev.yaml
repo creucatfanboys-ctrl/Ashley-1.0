@@ -1,0 +1,14 @@
+# This is a small pipeline-validation model, NOT the 251B target.
+model:
+  vocab_size: 256
+  d_model: 128
+  n_heads: 4
+  n_layers: 4
+  max_seq_len: 128
+training:
+  batch_size: 8
+  steps: 100
+  learning_rate: 0.0003
+  log_every: 10
+  save_every: 50
+  output_dir: checkpoints/dev
