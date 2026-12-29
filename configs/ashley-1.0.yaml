@@ -1,0 +1,27 @@
+model:
+  name: Ashley-1.0
+  modality: text
+  parameter_target: 251000000000
+  parameter_target_label: "251B design target; not yet trained"
+  architecture: decoder_only_transformer
+  tokenizer: to_be_selected
+  context_length: to_be_benchmarked
+  vocabulary_size: to_be_selected
+
+training:
+  status: not_started
+  dataset: not_selected
+  precision: bf16
+  distributed_training: required_at_target_scale
+  checkpoint_format: safetensors
+
+inference:
+  external_api_required: false
+  intended_mode: local
+  weights_available: false
+  quantization: to_be_evaluated
+
+notes:
+  - "This is a project specification, not a trained model."
+  - "Do not attempt 251B training on GitHub-hosted runners."
+  - "Finalize architecture dimensions after compute planning."
